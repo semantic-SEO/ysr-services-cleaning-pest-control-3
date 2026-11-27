@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/ysr-services-cleaning-pest-control-3/sitemap.xml
